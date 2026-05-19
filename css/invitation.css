@@ -1,0 +1,372 @@
+/* header  */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    color: #f6efe9;
+    background: #120a16;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+html {
+	scroll-behavior: smooth;
+}
+
+.logo span{
+    color: #f5bb00;
+}
+
+.bg-color{
+    background-color: #3a1b47;
+  }
+  /* header end  */
+
+
+  /* main content  */
+  /* epcoming event  */
+.banner-img  {
+    background: url(../images/10.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.75rem;
+    padding: 7rem 1rem 5rem;
+    width: 100%;
+    height: 738px;
+}
+.banner-img::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 8, 12, 0.35) 0%, rgba(10, 8, 12, 0.68) 100%);
+    pointer-events: none;
+}
+.banner-img > *{
+    position: relative;
+    z-index: 1;
+}
+.invite-copy{
+    text-align: center;
+}
+.invite-label{
+    margin: 0 0 1rem;
+    color: #f4d58d;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+.banner-img h1{
+    margin: 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(3.2rem, 9vw, 7rem);
+    line-height: 0.95;
+    letter-spacing: 0.04em;
+    color: #fff8f1;
+    text-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+}
+@media (max-width: 991px){
+    .banner-img{
+        height: 650px;
+    }
+}
+.countdown{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(72px, 1fr));
+    gap: 1rem;
+    width: min(100%, 720px);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.countdown div{
+    position: relative;
+    min-width: 0;
+    height: 102px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: rgba(22, 15, 20, 0.76);
+    color: #fff7ef;
+    border: 1px solid rgba(244, 213, 141, 0.28);
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+    font-size: clamp(1.65rem, 2.4vw, 2.35rem);
+    font-weight: 500;
+}
+.countdown div:before{
+    content: '';
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 22px);
+    height: 28px;
+    background: #f4d58d;
+    color: #24151f;
+    font-size: 0.42em;
+    line-height: 28px;
+    font-weight: 600;
+    border-radius: 999px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.countdown #day:before{
+    content: 'Days';
+}
+.countdown #hour:before{
+    content: 'Hours';
+}
+.countdown #minute:before{
+    content: 'Minutes';
+}
+.countdown #second:before{
+    content: 'Seconds';
+}
+
+@media only screen and (min-width: 0px){
+    .countdown{
+        grid-template-columns: repeat(2, minmax(0, 140px));
+        justify-content: center;
+    }
+    .countdown div{
+        height: 78px;
+        font-size: 1.5em;
+    }
+    .countdown div:before{
+        bottom: -16px;
+        height: 22px;
+        line-height: 22px;
+    }
+}
+
+@media only screen and (min-width: 180px){
+    .countdown{
+        grid-template-columns: repeat(2, minmax(0, 140px));
+        justify-content: center;
+    }
+    .countdown div{
+        height: 78px;
+        font-size: 1.5em;
+    }
+    .countdown div:before{
+        bottom: -16px;
+        height: 22px;
+        line-height: 22px;
+    }
+}
+
+@media only screen and (min-width: 320px){
+    .countdown{
+        grid-template-columns: repeat(2, minmax(0, 150px));
+        justify-content: center;
+    }
+    .countdown div{
+        height: 80px;
+        font-size: 1.5em;
+    }
+    .countdown div:before{
+        bottom: -16px;
+        height: 22px;
+        line-height: 22px;
+    }
+}
+
+@media only screen and (min-width: 480px){
+    .countdown{
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .countdown div{
+        height: 86px;
+        font-size: 1.6em;
+    }
+    .countdown div:before{
+        bottom: -17px;
+        height: 24px;
+        line-height: 24px;
+    }
+}
+
+@media only screen and (min-width: 600px){
+    .countdown{
+        width: min(100%, 640px);
+    }
+    .countdown div{
+        height: 92px;
+        font-size: 1.75em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+@media only screen and (min-width: 768px){
+    .countdown{
+        width: min(100%, 700px);
+    }
+    .countdown div{
+        height: 96px;
+        font-size: 1.85em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+@media only screen and (min-width: 900px){
+    .countdown{
+        width: min(100%, 740px);
+    }
+    .countdown div{
+        height: 98px;
+        font-size: 1.95em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+@media only screen and (min-width: 1024px){
+    .countdown{
+        width: min(100%, 760px);
+    }
+    .countdown div{
+        height: 100px;
+        font-size: 2.05em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+@media only screen and (min-width: 1200px){
+    .countdown{
+        width: min(100%, 820px);
+    }
+    .countdown div{
+        height: 102px;
+        font-size: 2.1em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+@media only screen and (min-width: 1700px){
+    .countdown{
+        width: min(100%, 860px);
+    }
+    .countdown div{
+        height: 104px;
+        font-size: 2.15em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+@media only screen and (min-width: 2200px){
+    .countdown{
+        width: min(100%, 900px);
+    }
+    .countdown div{
+        height: 108px;
+        font-size: 2.2em;
+    }
+    .countdown div:before{
+        bottom: -18px;
+        height: 26px;
+        line-height: 26px;
+    }
+}
+
+
+  /* epcoming event end */
+
+
+  /* past events  */
+  .backG{
+    width: 100%;
+    background: linear-gradient(180deg, #f7f1ea 0%, #efe3d6 100%);
+    padding: 5rem 1rem 4rem;
+    margin-bottom: -9px;
+  }
+    .event-container{
+        font-family: "Montserrat", sans-serif;
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .event-container img{
+        display: block;
+        width: min(100%, 620px) !important;
+        margin: 0 auto !important;
+        border-radius: 24px;
+        box-shadow: 0 24px 60px rgba(37, 22, 31, 0.18);
+        border: 10px solid rgba(255, 255, 255, 0.8);
+    }
+
+    .site-footer{
+        background: linear-gradient(180deg, #140d1a 0%, #0d0911 100%);
+        border-top: 1px solid rgba(244, 213, 141, 0.2);
+        padding: 2rem 1rem;
+        width: 100%;
+        margin-top: auto;
+    }
+    .footer-inner{
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .footer-title{
+        margin: 0;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 1.8rem;
+        letter-spacing: 0.04em;
+        color: #fff8f1;
+    }
+    .footer-text{
+        margin: 0.55rem 0 1rem;
+        color: rgba(246, 239, 233, 0.82);
+        font-size: 0.98rem;
+    }
+    .footer-link{
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.85rem 1.35rem;
+        border-radius: 999px;
+        text-decoration: none;
+        color: #24151f;
+        background: #f4d58d;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .footer-link:hover{
+        transform: translateY(-1px);
+        box-shadow: 0 12px 24px rgba(244, 213, 141, 0.18);
+    }
+  
